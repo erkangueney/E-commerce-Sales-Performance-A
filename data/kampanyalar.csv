@@ -1,0 +1,21 @@
+KampanyaID,KampanyaAdi,BaslangicTarihi,BitisTarihi,IndirimOrani,KampanyaTipi,HedefKategori,MinSepetTutari
+K001,Yılbaşı İndirimi,2024-01-01,2024-01-15,15,Sezonsal,Tüm Kategoriler,500
+K002,Sevgililer Günü,2024-02-10,2024-02-14,10,Özel Gün,Kişisel Bakım,200
+K003,8 Mart Kadınlar Günü,2024-03-05,2024-03-08,20,Özel Gün,Giyim,300
+K004,Bahar Festivali,2024-03-20,2024-04-10,12,Sezonsal,Tüm Kategoriler,400
+K005,Anneler Günü,2024-05-05,2024-05-12,15,Özel Gün,Anne & Bebek,250
+K006,Yaz İndirimi,2024-06-15,2024-07-15,25,Sezonsal,Giyim,500
+K007,Okula Dönüş,2024-08-25,2024-09-15,18,Sezonsal,Elektronik,1000
+K008,Ekim Cumhuriyet Bayramı,2024-10-25,2024-10-31,20,Özel Gün,Tüm Kategoriler,300
+K009,11.11 Bekarlar Günü,2024-11-11,2024-11-11,30,Özel Gün,Tüm Kategoriler,200
+K010,Black Friday,2024-11-25,2024-12-01,35,Sezonsal,Tüm Kategoriler,500
+K011,Yılsonu Büyük İndirim,2024-12-15,2024-12-31,25,Sezonsal,Tüm Kategoriler,300
+K012,2025 Yılbaşı,2025-01-01,2025-01-10,15,Sezonsal,Tüm Kategoriler,500
+K013,Sevgililer Günü 2025,2025-02-10,2025-02-14,12,Özel Gün,Kişisel Bakım,200
+K014,Bahar 2025,2025-03-20,2025-04-15,15,Sezonsal,Tüm Kategoriler,400
+K015,Ramazan Bayramı,2025-03-28,2025-04-05,20,Özel Gün,Ev & Yaşam,500
+K016,Yaz 2025,2025-06-15,2025-07-20,28,Sezonsal,Giyim,400
+K017,Babalar Günü,2025-06-15,2025-06-20,15,Özel Gün,Elektronik,500
+K018,Eylül Teknoloji Haftası,2025-09-01,2025-09-10,20,Sezonsal,Elektronik,1500
+K019,Black Friday 2025,2025-11-24,2025-11-30,40,Sezonsal,Tüm Kategoriler,500
+K020,Yılsonu 2025,2025-12-15,2025-12-31,30,Sezonsal,Tüm Kategoriler,300

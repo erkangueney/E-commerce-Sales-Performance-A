@@ -1,0 +1,51 @@
+UrunID,UrunAdi,KategoriID,KategoriAdi,BirimFiyat,Maliyet,StokMiktari,TedarikciID
+1,iPhone 15 Pro,1,Elektronik,64999.00,52000.00,150,T001
+2,Samsung Galaxy S24,1,Elektronik,49999.00,38000.00,200,T002
+3,MacBook Air M3,1,Elektronik,54999.00,42000.00,80,T001
+4,iPad Pro 12.9,1,Elektronik,42999.00,33000.00,120,T001
+5,Sony WH-1000XM5,1,Elektronik,12999.00,8500.00,300,T003
+6,Apple Watch Series 9,1,Elektronik,17999.00,13000.00,250,T001
+7,Samsung 65" OLED TV,1,Elektronik,89999.00,68000.00,45,T002
+8,Nike Air Max 270,2,Giyim,4299.00,2100.00,500,T004
+9,Adidas Ultraboost,2,Giyim,5199.00,2800.00,400,T005
+10,Levi's 501 Jean,2,Giyim,2499.00,1200.00,600,T006
+11,Tommy Hilfiger Polo,2,Giyim,3299.00,1600.00,350,T006
+12,Zara Kadın Elbise,2,Giyim,1899.00,800.00,450,T007
+13,North Face Mont,2,Giyim,8999.00,4500.00,200,T008
+14,Dyson V15 Süpürge,3,Ev & Yaşam,24999.00,18000.00,100,T009
+15,Philips Airfryer XXL,3,Ev & Yaşam,8499.00,5200.00,180,T010
+16,iRobot Roomba i7,3,Ev & Yaşam,19999.00,14000.00,90,T009
+17,Karaca Çeyiz Seti,3,Ev & Yaşam,4999.00,2500.00,250,T011
+18,Bosch Bulaşık Makinesi,3,Ev & Yaşam,29999.00,22000.00,60,T010
+19,Arçelik Buzdolabı,3,Ev & Yaşam,34999.00,26000.00,40,T012
+20,Oral-B iO Series 9,4,Kişisel Bakım,6999.00,4200.00,200,T010
+21,Dyson Airwrap,4,Kişisel Bakım,14999.00,10000.00,150,T009
+22,La Roche-Posay Set,4,Kişisel Bakım,1299.00,650.00,800,T013
+23,Estée Lauder Parfüm,4,Kişisel Bakım,3499.00,1800.00,300,T013
+24,Gillette ProGlide,4,Kişisel Bakım,899.00,400.00,600,T014
+25,Nivea Bakım Seti,4,Kişisel Bakım,549.00,250.00,1000,T014
+26,PS5 Konsol,5,Oyun & Hobi,22999.00,18000.00,70,T003
+27,Xbox Series X,5,Oyun & Hobi,19999.00,15500.00,85,T015
+28,Nintendo Switch OLED,5,Oyun & Hobi,12999.00,9500.00,120,T016
+29,Lego Technic Set,5,Oyun & Hobi,3499.00,1800.00,200,T016
+30,Ravensburger Puzzle 1000,5,Oyun & Hobi,449.00,200.00,500,T016
+31,Canon EOS R6 II,5,Oyun & Hobi,89999.00,70000.00,30,T017
+32,Harry Potter Kutu Set,6,Kitap & Kırtasiye,1299.00,600.00,400,T018
+33,Atomic Habits,6,Kitap & Kırtasiye,189.00,80.00,1000,T018
+34,Moleskine Defter,6,Kitap & Kırtasiye,449.00,200.00,500,T019
+35,Parker Jotter Kalem,6,Kitap & Kırtasiye,699.00,350.00,300,T019
+36,Faber-Castell Boya Seti,6,Kitap & Kırtasiye,349.00,150.00,600,T019
+37,Whey Protein 2.27kg,7,Spor & Outdoor,1299.00,700.00,400,T020
+38,Decathlon Koşu Ayakkabısı,7,Spor & Outdoor,1799.00,900.00,350,T020
+39,Garmin Venu 3,7,Spor & Outdoor,14999.00,10500.00,100,T021
+40,Yoga Matı Premium,7,Spor & Outdoor,599.00,250.00,500,T020
+41,Dumbbell Set 20kg,7,Spor & Outdoor,2499.00,1300.00,200,T020
+42,Columbia Outdoor Ceket,7,Spor & Outdoor,5999.00,3200.00,150,T008
+43,Aptamil 1 Mama,8,Anne & Bebek,649.00,400.00,800,T022
+44,Chicco Bebek Arabası,8,Anne & Bebek,12999.00,8500.00,60,T022
+45,Pampers Premium Care,8,Anne & Bebek,549.00,300.00,1200,T023
+46,Fisher-Price Oyun Halısı,8,Anne & Bebek,1899.00,900.00,200,T022
+47,Philips Avent Biberon Set,8,Anne & Bebek,899.00,450.00,400,T010
+48,Bebek Güvenlik Seti,8,Anne & Bebek,399.00,180.00,500,T024
+49,Huawei MateBook D16,1,Elektronik,32999.00,25000.00,100,T025
+50,JBL Charge 5,1,Elektronik,4999.00,3000.00,250,T003
